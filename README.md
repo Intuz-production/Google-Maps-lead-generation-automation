@@ -82,7 +82,7 @@ No. Before appending a row, the workflow checks the Google Sheet and only adds u
 
 ## Related n8n templates from Intuz
 
-- [Personalized sales outreach from LinkedIn job signals with Apify & Google Gemini](https://github.com/Intuz-production/LinkedIn-Lead-Generation)
+- [Personalized sales outreach from LinkedIn job signals with Apify & Google Gemini](https://github.com/Intuz-production/LinkedIn-Hiring-Signal-Lead-Generation)
 - [Automate scraping Y Combinator startups with Apify & Google Sheets](https://github.com/Intuz-production/Y-Combinator-Startup-Scraper)
 - [Automate lead gen & email outreach with Apify, Apollo.io, GPT-4 & Google Sheets](https://github.com/Intuz-production/AI-Lead-Generation-Automation)
 
